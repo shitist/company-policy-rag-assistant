@@ -1,7 +1,7 @@
 # Company Policy RAG Assistant
 
 > **已归档（旧版仓库）：** 本仓库（v1 基础版）已整合迁移至主仓库 [**company-policy-langgraph-assistant**](https://github.com/shitist/company-policy-langgraph-assistant)（保留原有 RAG 底座并新增 LangGraph 编排、短期多轮记忆与完整三语界面）。  
-> **在线 Demo 说明：** 对应的 [Hugging Face Space](https://huggingface.co/spaces/Boatlee/company-policy-rag-assistant) 保留展示的是本旧版（v1）Demo。
+> **在线 Demo 已升级：** [Hugging Face Space](https://huggingface.co/spaces/Boatlee/company-policy-rag-assistant) 现已切换为主仓库的 LangGraph v2 版本。
 
 面向制度检索、引用式回答和来源追溯的 Policy RAG Assistant。
 

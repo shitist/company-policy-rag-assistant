@@ -1,7 +1,7 @@
 # Company Policy RAG Assistant
 
 > **アーカイブ済み（旧版リポジトリ）：** 本リポジトリ（v1）はメインリポジトリ [**company-policy-langgraph-assistant**](https://github.com/shitist/company-policy-langgraph-assistant) に統合されました（従来の RAG 基盤に加え、LangGraph オーケストレーション・短期メモリ・3 言語 UI を搭載）。  
-> **デモについて：** [Hugging Face Space](https://huggingface.co/spaces/Boatlee/company-policy-rag-assistant) はこの旧版（v1）デモのスナップショットです。
+> **デモ更新済み：** [Hugging Face Space](https://huggingface.co/spaces/Boatlee/company-policy-rag-assistant) はメインリポジトリの LangGraph v2 版にアップグレードされました。
 
 Policy search、citation-based answering、source inspection のための RAG assistant です。
 

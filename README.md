@@ -1,11 +1,11 @@
 # Company Policy RAG Assistant
 
 > **Archived / Legacy Repository:** This v1 repository has been consolidated into [**company-policy-langgraph-assistant**](https://github.com/shitist/company-policy-langgraph-assistant), which retains this RAG foundation and adds LangGraph orchestration, short-term memory, and full trilingual UI support.  
-> **Legacy Demo Notice:** The linked [Hugging Face Space](https://huggingface.co/spaces/Boatlee/company-policy-rag-assistant) hosts this legacy v1 demo for reference.
+> **Live Demo Updated:** The [Hugging Face Space](https://huggingface.co/spaces/Boatlee/company-policy-rag-assistant) now hosts the upgraded LangGraph v2 version from the main repository.
 
 Policy search with retrieval, citations, and source inspection.
 
-Live demo (legacy v1): [Hugging Face Space](https://huggingface.co/spaces/Boatlee/company-policy-rag-assistant)
+Live demo (upgraded to LangGraph v2): [Hugging Face Space](https://huggingface.co/spaces/Boatlee/company-policy-rag-assistant)
 
 Languages: [English](README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
